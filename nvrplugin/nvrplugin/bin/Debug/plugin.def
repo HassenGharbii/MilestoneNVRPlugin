@@ -1,0 +1,7 @@
+<plugin>
+   <file name="nvrplugin.dll"/>
+   <name>NVR Embarqué</name>
+   <manufacturer>MilestoneDev</manufacturer>
+   <description>Plugin for integrating an embedded NVR with Milestone XProtect. Supports live video streaming on demand and remote playback of NVR recordings.</description>
+   <version>1.0.0.0</version>
+</plugin>

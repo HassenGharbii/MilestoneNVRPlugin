@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {}
+  },
+  "projects": {
+    "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+        "projectName": "nvrplugin",
+        "projectPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+        "packagesPath": "C:\\Users\\Hassen\\.nuget\\packages\\",
+        "outputPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Hassen\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "dependencies": {
+            "MilestoneSystems.VideoOS.Platform": {
+              "target": "Package",
+              "version": "[*, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

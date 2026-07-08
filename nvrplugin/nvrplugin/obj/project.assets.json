@@ -115,468 +115,17 @@
             "locale": "zh-TW"
           }
         }
-      }
-    },
-    ".NETFramework,Version=v4.8/win": {
-      "MilestoneSystems.VideoOS.Platform/26.1.2": {
+      },
+      "MilestoneSystems.VideoOS.Platform.DriverFramework/26.1.2": {
         "type": "package",
         "compile": {
-          "lib/net47/VideoOS.Platform.dll": {
+          "lib/net47/VideoOS.Platform.DriverFramework.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net47/VideoOS.Platform.dll": {
+          "lib/net47/VideoOS.Platform.DriverFramework.dll": {
             "related": ".xml"
-          }
-        },
-        "resource": {
-          "lib/net47/ar-SA/VideoOS.Platform.resources.dll": {
-            "locale": "ar-SA"
-          },
-          "lib/net47/bg-BG/VideoOS.Platform.resources.dll": {
-            "locale": "bg-BG"
-          },
-          "lib/net47/cs-CZ/VideoOS.Platform.resources.dll": {
-            "locale": "cs-CZ"
-          },
-          "lib/net47/da-DK/VideoOS.Platform.resources.dll": {
-            "locale": "da-DK"
-          },
-          "lib/net47/de-DE/VideoOS.Platform.resources.dll": {
-            "locale": "de-DE"
-          },
-          "lib/net47/el-GR/VideoOS.Platform.resources.dll": {
-            "locale": "el-GR"
-          },
-          "lib/net47/es-ES/VideoOS.Platform.resources.dll": {
-            "locale": "es-ES"
-          },
-          "lib/net47/fa-IR/VideoOS.Platform.resources.dll": {
-            "locale": "fa-IR"
-          },
-          "lib/net47/fi-FI/VideoOS.Platform.resources.dll": {
-            "locale": "fi-FI"
-          },
-          "lib/net47/fr-FR/VideoOS.Platform.resources.dll": {
-            "locale": "fr-FR"
-          },
-          "lib/net47/he-IL/VideoOS.Platform.resources.dll": {
-            "locale": "he-IL"
-          },
-          "lib/net47/hi-IN/VideoOS.Platform.resources.dll": {
-            "locale": "hi-IN"
-          },
-          "lib/net47/hr-HR/VideoOS.Platform.resources.dll": {
-            "locale": "hr-HR"
-          },
-          "lib/net47/hu-HU/VideoOS.Platform.resources.dll": {
-            "locale": "hu-HU"
-          },
-          "lib/net47/is-IS/VideoOS.Platform.resources.dll": {
-            "locale": "is-IS"
-          },
-          "lib/net47/it-IT/VideoOS.Platform.resources.dll": {
-            "locale": "it-IT"
-          },
-          "lib/net47/ja-JP/VideoOS.Platform.resources.dll": {
-            "locale": "ja-JP"
-          },
-          "lib/net47/ko-KR/VideoOS.Platform.resources.dll": {
-            "locale": "ko-KR"
-          },
-          "lib/net47/nb-NO/VideoOS.Platform.resources.dll": {
-            "locale": "nb-NO"
-          },
-          "lib/net47/nl-NL/VideoOS.Platform.resources.dll": {
-            "locale": "nl-NL"
-          },
-          "lib/net47/pl-PL/VideoOS.Platform.resources.dll": {
-            "locale": "pl-PL"
-          },
-          "lib/net47/pt-BR/VideoOS.Platform.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net47/ro-RO/VideoOS.Platform.resources.dll": {
-            "locale": "ro-RO"
-          },
-          "lib/net47/ru-RU/VideoOS.Platform.resources.dll": {
-            "locale": "ru-RU"
-          },
-          "lib/net47/sk-SK/VideoOS.Platform.resources.dll": {
-            "locale": "sk-SK"
-          },
-          "lib/net47/sr-Latn-RS/VideoOS.Platform.resources.dll": {
-            "locale": "sr-Latn-RS"
-          },
-          "lib/net47/sv-SE/VideoOS.Platform.resources.dll": {
-            "locale": "sv-SE"
-          },
-          "lib/net47/th-TH/VideoOS.Platform.resources.dll": {
-            "locale": "th-TH"
-          },
-          "lib/net47/tr-TR/VideoOS.Platform.resources.dll": {
-            "locale": "tr-TR"
-          },
-          "lib/net47/uk-UA/VideoOS.Platform.resources.dll": {
-            "locale": "uk-UA"
-          },
-          "lib/net47/vi-VN/VideoOS.Platform.resources.dll": {
-            "locale": "vi-VN"
-          },
-          "lib/net47/zh-CN/VideoOS.Platform.resources.dll": {
-            "locale": "zh-CN"
-          },
-          "lib/net47/zh-TW/VideoOS.Platform.resources.dll": {
-            "locale": "zh-TW"
-          }
-        }
-      }
-    },
-    ".NETFramework,Version=v4.8/win-arm64": {
-      "MilestoneSystems.VideoOS.Platform/26.1.2": {
-        "type": "package",
-        "compile": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "resource": {
-          "lib/net47/ar-SA/VideoOS.Platform.resources.dll": {
-            "locale": "ar-SA"
-          },
-          "lib/net47/bg-BG/VideoOS.Platform.resources.dll": {
-            "locale": "bg-BG"
-          },
-          "lib/net47/cs-CZ/VideoOS.Platform.resources.dll": {
-            "locale": "cs-CZ"
-          },
-          "lib/net47/da-DK/VideoOS.Platform.resources.dll": {
-            "locale": "da-DK"
-          },
-          "lib/net47/de-DE/VideoOS.Platform.resources.dll": {
-            "locale": "de-DE"
-          },
-          "lib/net47/el-GR/VideoOS.Platform.resources.dll": {
-            "locale": "el-GR"
-          },
-          "lib/net47/es-ES/VideoOS.Platform.resources.dll": {
-            "locale": "es-ES"
-          },
-          "lib/net47/fa-IR/VideoOS.Platform.resources.dll": {
-            "locale": "fa-IR"
-          },
-          "lib/net47/fi-FI/VideoOS.Platform.resources.dll": {
-            "locale": "fi-FI"
-          },
-          "lib/net47/fr-FR/VideoOS.Platform.resources.dll": {
-            "locale": "fr-FR"
-          },
-          "lib/net47/he-IL/VideoOS.Platform.resources.dll": {
-            "locale": "he-IL"
-          },
-          "lib/net47/hi-IN/VideoOS.Platform.resources.dll": {
-            "locale": "hi-IN"
-          },
-          "lib/net47/hr-HR/VideoOS.Platform.resources.dll": {
-            "locale": "hr-HR"
-          },
-          "lib/net47/hu-HU/VideoOS.Platform.resources.dll": {
-            "locale": "hu-HU"
-          },
-          "lib/net47/is-IS/VideoOS.Platform.resources.dll": {
-            "locale": "is-IS"
-          },
-          "lib/net47/it-IT/VideoOS.Platform.resources.dll": {
-            "locale": "it-IT"
-          },
-          "lib/net47/ja-JP/VideoOS.Platform.resources.dll": {
-            "locale": "ja-JP"
-          },
-          "lib/net47/ko-KR/VideoOS.Platform.resources.dll": {
-            "locale": "ko-KR"
-          },
-          "lib/net47/nb-NO/VideoOS.Platform.resources.dll": {
-            "locale": "nb-NO"
-          },
-          "lib/net47/nl-NL/VideoOS.Platform.resources.dll": {
-            "locale": "nl-NL"
-          },
-          "lib/net47/pl-PL/VideoOS.Platform.resources.dll": {
-            "locale": "pl-PL"
-          },
-          "lib/net47/pt-BR/VideoOS.Platform.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net47/ro-RO/VideoOS.Platform.resources.dll": {
-            "locale": "ro-RO"
-          },
-          "lib/net47/ru-RU/VideoOS.Platform.resources.dll": {
-            "locale": "ru-RU"
-          },
-          "lib/net47/sk-SK/VideoOS.Platform.resources.dll": {
-            "locale": "sk-SK"
-          },
-          "lib/net47/sr-Latn-RS/VideoOS.Platform.resources.dll": {
-            "locale": "sr-Latn-RS"
-          },
-          "lib/net47/sv-SE/VideoOS.Platform.resources.dll": {
-            "locale": "sv-SE"
-          },
-          "lib/net47/th-TH/VideoOS.Platform.resources.dll": {
-            "locale": "th-TH"
-          },
-          "lib/net47/tr-TR/VideoOS.Platform.resources.dll": {
-            "locale": "tr-TR"
-          },
-          "lib/net47/uk-UA/VideoOS.Platform.resources.dll": {
-            "locale": "uk-UA"
-          },
-          "lib/net47/vi-VN/VideoOS.Platform.resources.dll": {
-            "locale": "vi-VN"
-          },
-          "lib/net47/zh-CN/VideoOS.Platform.resources.dll": {
-            "locale": "zh-CN"
-          },
-          "lib/net47/zh-TW/VideoOS.Platform.resources.dll": {
-            "locale": "zh-TW"
-          }
-        }
-      }
-    },
-    ".NETFramework,Version=v4.8/win-x64": {
-      "MilestoneSystems.VideoOS.Platform/26.1.2": {
-        "type": "package",
-        "compile": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "resource": {
-          "lib/net47/ar-SA/VideoOS.Platform.resources.dll": {
-            "locale": "ar-SA"
-          },
-          "lib/net47/bg-BG/VideoOS.Platform.resources.dll": {
-            "locale": "bg-BG"
-          },
-          "lib/net47/cs-CZ/VideoOS.Platform.resources.dll": {
-            "locale": "cs-CZ"
-          },
-          "lib/net47/da-DK/VideoOS.Platform.resources.dll": {
-            "locale": "da-DK"
-          },
-          "lib/net47/de-DE/VideoOS.Platform.resources.dll": {
-            "locale": "de-DE"
-          },
-          "lib/net47/el-GR/VideoOS.Platform.resources.dll": {
-            "locale": "el-GR"
-          },
-          "lib/net47/es-ES/VideoOS.Platform.resources.dll": {
-            "locale": "es-ES"
-          },
-          "lib/net47/fa-IR/VideoOS.Platform.resources.dll": {
-            "locale": "fa-IR"
-          },
-          "lib/net47/fi-FI/VideoOS.Platform.resources.dll": {
-            "locale": "fi-FI"
-          },
-          "lib/net47/fr-FR/VideoOS.Platform.resources.dll": {
-            "locale": "fr-FR"
-          },
-          "lib/net47/he-IL/VideoOS.Platform.resources.dll": {
-            "locale": "he-IL"
-          },
-          "lib/net47/hi-IN/VideoOS.Platform.resources.dll": {
-            "locale": "hi-IN"
-          },
-          "lib/net47/hr-HR/VideoOS.Platform.resources.dll": {
-            "locale": "hr-HR"
-          },
-          "lib/net47/hu-HU/VideoOS.Platform.resources.dll": {
-            "locale": "hu-HU"
-          },
-          "lib/net47/is-IS/VideoOS.Platform.resources.dll": {
-            "locale": "is-IS"
-          },
-          "lib/net47/it-IT/VideoOS.Platform.resources.dll": {
-            "locale": "it-IT"
-          },
-          "lib/net47/ja-JP/VideoOS.Platform.resources.dll": {
-            "locale": "ja-JP"
-          },
-          "lib/net47/ko-KR/VideoOS.Platform.resources.dll": {
-            "locale": "ko-KR"
-          },
-          "lib/net47/nb-NO/VideoOS.Platform.resources.dll": {
-            "locale": "nb-NO"
-          },
-          "lib/net47/nl-NL/VideoOS.Platform.resources.dll": {
-            "locale": "nl-NL"
-          },
-          "lib/net47/pl-PL/VideoOS.Platform.resources.dll": {
-            "locale": "pl-PL"
-          },
-          "lib/net47/pt-BR/VideoOS.Platform.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net47/ro-RO/VideoOS.Platform.resources.dll": {
-            "locale": "ro-RO"
-          },
-          "lib/net47/ru-RU/VideoOS.Platform.resources.dll": {
-            "locale": "ru-RU"
-          },
-          "lib/net47/sk-SK/VideoOS.Platform.resources.dll": {
-            "locale": "sk-SK"
-          },
-          "lib/net47/sr-Latn-RS/VideoOS.Platform.resources.dll": {
-            "locale": "sr-Latn-RS"
-          },
-          "lib/net47/sv-SE/VideoOS.Platform.resources.dll": {
-            "locale": "sv-SE"
-          },
-          "lib/net47/th-TH/VideoOS.Platform.resources.dll": {
-            "locale": "th-TH"
-          },
-          "lib/net47/tr-TR/VideoOS.Platform.resources.dll": {
-            "locale": "tr-TR"
-          },
-          "lib/net47/uk-UA/VideoOS.Platform.resources.dll": {
-            "locale": "uk-UA"
-          },
-          "lib/net47/vi-VN/VideoOS.Platform.resources.dll": {
-            "locale": "vi-VN"
-          },
-          "lib/net47/zh-CN/VideoOS.Platform.resources.dll": {
-            "locale": "zh-CN"
-          },
-          "lib/net47/zh-TW/VideoOS.Platform.resources.dll": {
-            "locale": "zh-TW"
-          }
-        }
-      }
-    },
-    ".NETFramework,Version=v4.8/win-x86": {
-      "MilestoneSystems.VideoOS.Platform/26.1.2": {
-        "type": "package",
-        "compile": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net47/VideoOS.Platform.dll": {
-            "related": ".xml"
-          }
-        },
-        "resource": {
-          "lib/net47/ar-SA/VideoOS.Platform.resources.dll": {
-            "locale": "ar-SA"
-          },
-          "lib/net47/bg-BG/VideoOS.Platform.resources.dll": {
-            "locale": "bg-BG"
-          },
-          "lib/net47/cs-CZ/VideoOS.Platform.resources.dll": {
-            "locale": "cs-CZ"
-          },
-          "lib/net47/da-DK/VideoOS.Platform.resources.dll": {
-            "locale": "da-DK"
-          },
-          "lib/net47/de-DE/VideoOS.Platform.resources.dll": {
-            "locale": "de-DE"
-          },
-          "lib/net47/el-GR/VideoOS.Platform.resources.dll": {
-            "locale": "el-GR"
-          },
-          "lib/net47/es-ES/VideoOS.Platform.resources.dll": {
-            "locale": "es-ES"
-          },
-          "lib/net47/fa-IR/VideoOS.Platform.resources.dll": {
-            "locale": "fa-IR"
-          },
-          "lib/net47/fi-FI/VideoOS.Platform.resources.dll": {
-            "locale": "fi-FI"
-          },
-          "lib/net47/fr-FR/VideoOS.Platform.resources.dll": {
-            "locale": "fr-FR"
-          },
-          "lib/net47/he-IL/VideoOS.Platform.resources.dll": {
-            "locale": "he-IL"
-          },
-          "lib/net47/hi-IN/VideoOS.Platform.resources.dll": {
-            "locale": "hi-IN"
-          },
-          "lib/net47/hr-HR/VideoOS.Platform.resources.dll": {
-            "locale": "hr-HR"
-          },
-          "lib/net47/hu-HU/VideoOS.Platform.resources.dll": {
-            "locale": "hu-HU"
-          },
-          "lib/net47/is-IS/VideoOS.Platform.resources.dll": {
-            "locale": "is-IS"
-          },
-          "lib/net47/it-IT/VideoOS.Platform.resources.dll": {
-            "locale": "it-IT"
-          },
-          "lib/net47/ja-JP/VideoOS.Platform.resources.dll": {
-            "locale": "ja-JP"
-          },
-          "lib/net47/ko-KR/VideoOS.Platform.resources.dll": {
-            "locale": "ko-KR"
-          },
-          "lib/net47/nb-NO/VideoOS.Platform.resources.dll": {
-            "locale": "nb-NO"
-          },
-          "lib/net47/nl-NL/VideoOS.Platform.resources.dll": {
-            "locale": "nl-NL"
-          },
-          "lib/net47/pl-PL/VideoOS.Platform.resources.dll": {
-            "locale": "pl-PL"
-          },
-          "lib/net47/pt-BR/VideoOS.Platform.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net47/ro-RO/VideoOS.Platform.resources.dll": {
-            "locale": "ro-RO"
-          },
-          "lib/net47/ru-RU/VideoOS.Platform.resources.dll": {
-            "locale": "ru-RU"
-          },
-          "lib/net47/sk-SK/VideoOS.Platform.resources.dll": {
-            "locale": "sk-SK"
-          },
-          "lib/net47/sr-Latn-RS/VideoOS.Platform.resources.dll": {
-            "locale": "sr-Latn-RS"
-          },
-          "lib/net47/sv-SE/VideoOS.Platform.resources.dll": {
-            "locale": "sv-SE"
-          },
-          "lib/net47/th-TH/VideoOS.Platform.resources.dll": {
-            "locale": "th-TH"
-          },
-          "lib/net47/tr-TR/VideoOS.Platform.resources.dll": {
-            "locale": "tr-TR"
-          },
-          "lib/net47/uk-UA/VideoOS.Platform.resources.dll": {
-            "locale": "uk-UA"
-          },
-          "lib/net47/vi-VN/VideoOS.Platform.resources.dll": {
-            "locale": "vi-VN"
-          },
-          "lib/net47/zh-CN/VideoOS.Platform.resources.dll": {
-            "locale": "zh-CN"
-          },
-          "lib/net47/zh-TW/VideoOS.Platform.resources.dll": {
-            "locale": "zh-TW"
           }
         }
       }
@@ -630,11 +179,27 @@
         "milestonesystems.videoos.platform.26.1.2.nupkg.sha512",
         "milestonesystems.videoos.platform.nuspec"
       ]
+    },
+    "MilestoneSystems.VideoOS.Platform.DriverFramework/26.1.2": {
+      "sha512": "MprvN7C4kNEQLluOEunRdCueq2U4pHM95tanYqyvLGWhbK3GMeWrN6HbiO04byO9qH7OEeyVbovaFv+q4tnpSg==",
+      "type": "package",
+      "path": "milestonesystems.videoos.platform.driverframework/26.1.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "MIPSDK_EULA.txt",
+        "images/MilestoneLogo.png",
+        "lib/net47/VideoOS.Platform.DriverFramework.dll",
+        "lib/net47/VideoOS.Platform.DriverFramework.xml",
+        "milestonesystems.videoos.platform.driverframework.26.1.2.nupkg.sha512",
+        "milestonesystems.videoos.platform.driverframework.nuspec"
+      ]
     }
   },
   "projectFileDependencyGroups": {
     ".NETFramework,Version=v4.8": [
-      "MilestoneSystems.VideoOS.Platform >= *"
+      "MilestoneSystems.VideoOS.Platform >= *",
+      "MilestoneSystems.VideoOS.Platform.DriverFramework >= *"
     ]
   },
   "packageFolders": {
@@ -644,11 +209,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+      "projectUniqueName": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
       "projectName": "nvrplugin",
-      "projectPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+      "projectPath": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
       "packagesPath": "C:\\Users\\Hassen\\.nuget\\packages\\",
-      "outputPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\obj\\",
+      "outputPath": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\obj\\",
       "projectStyle": "PackageReference",
       "skipContentFileWrite": true,
       "UsingMicrosoftNETSdk": false,
@@ -684,22 +249,12 @@
           "MilestoneSystems.VideoOS.Platform": {
             "target": "Package",
             "version": "[*, )"
+          },
+          "MilestoneSystems.VideoOS.Platform.DriverFramework": {
+            "target": "Package",
+            "version": "[*, )"
           }
         }
-      }
-    },
-    "runtimes": {
-      "win": {
-        "#import": []
-      },
-      "win-arm64": {
-        "#import": []
-      },
-      "win-x64": {
-        "#import": []
-      },
-      "win-x86": {
-        "#import": []
       }
     }
   }

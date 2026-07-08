@@ -49,11 +49,10 @@ namespace nvrplugin.Client
             _messageRegistrationObjects.Add(EnvironmentManager.Instance.RegisterReceiver(WorkSpaceStateChangedReceiver, new MessageIdFilter(MessageId.SmartClient.WorkSpaceStateChangedIndication)));
             _messageRegistrationObjects.Add(EnvironmentManager.Instance.RegisterReceiver(SelectedViewChangedReceiver, new MessageIdFilter(MessageId.SmartClient.SelectedViewChangedIndication)));
 
-            //build view layout - modify to your needs. Here we use a matrix of 1000x1000 to define the layout 
+            //build view layout - matrix of 1000x1000: a camera preview on the left, and the NVR device status/list panel filling the rest
             List<Rectangle> rectangles = new List<Rectangle>();
-            rectangles.Add(new Rectangle(000, 000, 200, 200));      // Index 0 = Used by a camera below
-            rectangles.Add(new Rectangle(200, 000, 800, 200));      // Index 1 = the sample ViewItem
-            rectangles.Add(new Rectangle(000, 200, 1000, 800));     // Index 2
+            rectangles.Add(new Rectangle(000, 000, 300, 300));      // Index 0 = Camera preview
+            rectangles.Add(new Rectangle(300, 000, 700, 1000));     // Index 1 = NVR device status/list panel
             ViewAndLayoutItem.Layout = rectangles.ToArray();
             ViewAndLayoutItem.Name = Name;
 
@@ -67,14 +66,6 @@ namespace nvrplugin.Client
             ViewAndLayoutItem.InsertBuiltinViewItem(0, ViewAndLayoutItem.CameraBuiltinId, properties);
 
             ViewAndLayoutItem.InsertViewItemPlugin(1, new nvrpluginWorkSpaceViewItemPlugin(), new Dictionary<string, string>());
-
-            Dictionary<String, String> properties2 = new Dictionary<string, string>();
-            properties2.Add("URL", "http://google.com");
-            properties2.Add("Scaling", "4"); // fit in 640x480
-            properties2.Add("Addscript", "false");
-            properties2.Add("HideNavigationBar", "false");
-            ViewAndLayoutItem.InsertBuiltinViewItem(2, ViewAndLayoutItem.HTMLBuiltinId, properties2);
-
         }
 
         /// <summary>

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {}
+    "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {}
   },
   "projects": {
-    "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {
+    "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+        "projectUniqueName": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
         "projectName": "nvrplugin",
-        "projectPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+        "projectPath": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
         "packagesPath": "C:\\Users\\Hassen\\.nuget\\packages\\",
-        "outputPath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\obj\\",
+        "outputPath": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\obj\\",
         "projectStyle": "PackageReference",
         "skipContentFileWrite": true,
         "UsingMicrosoftNETSdk": false,
@@ -47,22 +47,12 @@
             "MilestoneSystems.VideoOS.Platform": {
               "target": "Package",
               "version": "[*, )"
+            },
+            "MilestoneSystems.VideoOS.Platform.DriverFramework": {
+              "target": "Package",
+              "version": "[*, )"
             }
           }
-        }
-      },
-      "runtimes": {
-        "win": {
-          "#import": []
-        },
-        "win-arm64": {
-          "#import": []
-        },
-        "win-x64": {
-          "#import": []
-        },
-        "win-x86": {
-          "#import": []
         }
       }
     }

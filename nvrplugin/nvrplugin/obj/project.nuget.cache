@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "53kp1xP4bhM=",
+  "dgSpecHash": "826z2FoHfJA=",
   "success": true,
-  "projectFilePath": "F:\\milestonedev\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
+  "projectFilePath": "F:\\milestonedev\\MilestoneNVRPlugin\\nvrplugin\\nvrplugin\\nvrplugin.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Hassen\\.nuget\\packages\\milestonesystems.videoos.platform\\26.1.2\\milestonesystems.videoos.platform.26.1.2.nupkg.sha512"
+    "C:\\Users\\Hassen\\.nuget\\packages\\milestonesystems.videoos.platform\\26.1.2\\milestonesystems.videoos.platform.26.1.2.nupkg.sha512",
+    "C:\\Users\\Hassen\\.nuget\\packages\\milestonesystems.videoos.platform.driverframework\\26.1.2\\milestonesystems.videoos.platform.driverframework.26.1.2.nupkg.sha512"
   ],
   "logs": []
 }

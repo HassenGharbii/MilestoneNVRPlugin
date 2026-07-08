@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin>
+  <file name="nvrplugin.dll" debug="false" />
+</plugin>

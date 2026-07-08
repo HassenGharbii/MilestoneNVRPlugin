@@ -1,4 +1,7 @@
 using System;
+using System.Collections.Generic;
+using System.Windows;
+using VideoOS.Platform;
 using VideoOS.Platform.Client;
 
 namespace nvrplugin.Client
@@ -8,6 +11,15 @@ namespace nvrplugin.Client
     /// </summary>
     public partial class nvrpluginWorkSpaceViewItemWpfUserControl : ViewItemWpfUserControl
     {
+        private class NvrDeviceRow
+        {
+            public string Name { get; set; }
+            public string IPAddress { get; set; }
+            public string Port { get; set; }
+            public string ChannelCount { get; set; }
+            public string Status { get; set; }
+        }
+
         public nvrpluginWorkSpaceViewItemWpfUserControl()
         {
             InitializeComponent();
@@ -15,10 +27,49 @@ namespace nvrplugin.Client
 
         public override void Init()
         {
+            RefreshDevices();
         }
 
         public override void Close()
         {
+        }
+
+        private void buttonRefresh_Click(object sender, RoutedEventArgs e)
+        {
+            RefreshDevices();
+        }
+
+        private void RefreshDevices()
+        {
+            var nvrItems = Configuration.Instance.GetItemConfigurations(
+                nvrpluginDefinition.nvrpluginPluginId, null, nvrpluginDefinition.nvrpluginKind);
+
+            var rows = new List<NvrDeviceRow>();
+
+            if (nvrItems != null)
+            {
+                foreach (Item item in nvrItems)
+                {
+                    string ip = item.Properties.ContainsKey("IPAddress") ? item.Properties["IPAddress"] : "";
+                    string port = item.Properties.ContainsKey("Port") ? item.Properties["Port"] : "";
+                    string channelCount = item.Properties.ContainsKey("ChannelCount") ? item.Properties["ChannelCount"] : "";
+                    string status = string.IsNullOrEmpty(ip) ? "Not configured" : "Configured";
+
+                    rows.Add(new NvrDeviceRow
+                    {
+                        Name = item.Name,
+                        IPAddress = ip,
+                        Port = port,
+                        ChannelCount = channelCount,
+                        Status = status
+                    });
+                }
+            }
+
+            dataGridDevices.ItemsSource = rows;
+            textSummary.Text = rows.Count > 0
+                ? string.Format("{0} NVR device(s) configured", rows.Count)
+                : "No NVR configured - add one in Management Client";
         }
 
         /// <summary>
